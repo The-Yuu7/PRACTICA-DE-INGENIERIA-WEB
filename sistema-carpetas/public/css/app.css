@@ -1,0 +1,69 @@
+:root {
+    --color-navbar: #0b2545;
+    --color-navbar-hover: #133c6b;
+    --color-surface: #f8fafc;
+    --color-border: #dbe4ee;
+}
+
+body {
+    background: linear-gradient(180deg, #f4f7fb 0%, #eef3f9 100%);
+    color: #1f2937;
+}
+
+.bg-institucional {
+    background-color: var(--color-navbar);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #fff;
+    background-color: var(--color-navbar-hover);
+    border-radius: 0.5rem;
+}
+
+.card {
+    border: 1px solid var(--color-border);
+    border-radius: 1rem;
+}
+
+.card-header {
+    border-bottom: 1px solid var(--color-border);
+    border-top-left-radius: 1rem !important;
+    border-top-right-radius: 1rem !important;
+}
+
+.table-responsive {
+    border-radius: 0.75rem;
+}
+
+.timeline {
+    position: relative;
+    margin-left: 0.75rem;
+    padding-left: 1.5rem;
+    border-left: 2px solid #cbd5e1;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-marker {
+    width: 0.85rem;
+    height: 0.85rem;
+    background: #0b2545;
+    border-radius: 50%;
+    position: absolute;
+    left: -2rem;
+    top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .timeline {
+        margin-left: 0.25rem;
+        padding-left: 1rem;
+    }
+
+    .timeline-marker {
+        left: -1.5rem;
+    }
+}
